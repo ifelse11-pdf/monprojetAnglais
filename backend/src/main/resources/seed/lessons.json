@@ -1,0 +1,742 @@
+[
+  {
+    "title": "Les salutations",
+    "description": "Dire bonjour, demander des nouvelles et prendre congé comme au Maroc.",
+    "level": "debutant",
+    "category": "premiers-mots",
+    "duration": 8,
+    "phrases": [
+      {
+        "arabic": "السلام",
+        "darija": "Salam",
+        "phonetic": "sa-lam",
+        "french": "Salut / Bonjour"
+      },
+      {
+        "arabic": "لاباس؟",
+        "darija": "Labas ?",
+        "phonetic": "la-bass",
+        "french": "Ça va ?"
+      },
+      {
+        "arabic": "لاباس، الحمد لله",
+        "darija": "Labas, hamdullah",
+        "phonetic": "la-bass, ham-dou-lillah",
+        "french": "Ça va, Dieu merci"
+      },
+      {
+        "arabic": "كيف داير؟",
+        "darija": "Kif dayr ?",
+        "phonetic": "kif da-yer",
+        "french": "Comment vas-tu ? (à un homme)"
+      },
+      {
+        "arabic": "صباح الخير",
+        "darija": "Sbah l-khir",
+        "phonetic": "sba-h el-khir",
+        "french": "Bonjour (le matin)"
+      },
+      {
+        "arabic": "مساء الخير",
+        "darija": "Msa l-khir",
+        "phonetic": "m-sa el-khir",
+        "french": "Bonsoir"
+      },
+      {
+        "arabic": "بسلامة",
+        "darija": "Bslama",
+        "phonetic": "bes-sla-ma",
+        "french": "Au revoir"
+      },
+      {
+        "arabic": "شكرا",
+        "darija": "Choukran",
+        "phonetic": "chouk-rane",
+        "french": "Merci"
+      },
+      {
+        "arabic": "عافاك",
+        "darija": "Afak",
+        "phonetic": "a-fak",
+        "french": "S'il te plaît"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Que veut dire « Labas ? »",
+        "options": [
+          "Merci",
+          "Combien ?",
+          "Au revoir",
+          "Ça va ?"
+        ],
+        "answer": "Ça va ?"
+      },
+      {
+        "prompt": "Comment dit-on « Au revoir » ?",
+        "options": [
+          "Bslama",
+          "Salam",
+          "Afak",
+          "Sbah l-khir"
+        ],
+        "answer": "Bslama"
+      },
+      {
+        "prompt": "Quelle expression utilise-t-on le matin ?",
+        "options": [
+          "Sbah l-khir",
+          "Msa l-khir",
+          "Bslama",
+          "Choukran"
+        ],
+        "answer": "Sbah l-khir"
+      },
+      {
+        "prompt": "Comment dit-on « S'il te plaît » ?",
+        "options": [
+          "Salam",
+          "Labas",
+          "Afak",
+          "Choukran"
+        ],
+        "answer": "Afak"
+      }
+    ]
+  },
+  {
+    "title": "Se présenter",
+    "description": "Donner son nom, dire d'où l'on vient et gérer les incompréhensions.",
+    "level": "debutant",
+    "category": "premiers-mots",
+    "duration": 10,
+    "phrases": [
+      {
+        "arabic": "سميتي أمين",
+        "darija": "Smiti Amine",
+        "phonetic": "smi-ti a-mine",
+        "french": "Je m'appelle Amine"
+      },
+      {
+        "arabic": "أشنو سميتك؟",
+        "darija": "Achno smitek ?",
+        "phonetic": "ach-no smi-tek",
+        "french": "Comment tu t'appelles ?"
+      },
+      {
+        "arabic": "أنا من فرنسا",
+        "darija": "Ana men Fransa",
+        "phonetic": "a-na men fran-sa",
+        "french": "Je viens de France"
+      },
+      {
+        "arabic": "من فين نتا؟",
+        "darija": "Mn fin nta ?",
+        "phonetic": "men fine n-ta",
+        "french": "Tu viens d'où ? (à un homme)"
+      },
+      {
+        "arabic": "متشرفين",
+        "darija": "Metcharfin",
+        "phonetic": "met-char-fine",
+        "french": "Enchanté"
+      },
+      {
+        "arabic": "كنتكلم شوية د الدارجة",
+        "darija": "Kantkellem chwiya d-darija",
+        "phonetic": "kan-tke-lem chwi-ya de da-ri-ja",
+        "french": "Je parle un peu le darija"
+      },
+      {
+        "arabic": "ما فهمتش",
+        "darija": "Ma fhemtch",
+        "phonetic": "ma f-hemt-ch",
+        "french": "Je n'ai pas compris"
+      },
+      {
+        "arabic": "عاود عافاك",
+        "darija": "3awd afak",
+        "phonetic": "aoud a-fak",
+        "french": "Répète, s'il te plaît"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Comment demande-t-on « Comment tu t'appelles ? »",
+        "options": [
+          "Kif dayr ?",
+          "Bchhal hada ?",
+          "Mn fin nta ?",
+          "Achno smitek ?"
+        ],
+        "answer": "Achno smitek ?"
+      },
+      {
+        "prompt": "Que signifie « Metcharfin » ?",
+        "options": [
+          "Bienvenue",
+          "Désolé",
+          "Enchanté",
+          "À bientôt"
+        ],
+        "answer": "Enchanté"
+      },
+      {
+        "prompt": "Que dire quand on n'a pas compris ?",
+        "options": [
+          "Smiti Amine",
+          "Bslama",
+          "Ma fhemtch",
+          "Safi"
+        ],
+        "answer": "Ma fhemtch"
+      }
+    ]
+  },
+  {
+    "title": "Les nombres de 1 à 10",
+    "description": "Compter en darija : indispensable pour les prix, les horaires et les adresses.",
+    "level": "debutant",
+    "category": "premiers-mots",
+    "duration": 10,
+    "phrases": [
+      {
+        "arabic": "واحد",
+        "darija": "Wahed",
+        "phonetic": "wa-hed",
+        "french": "Un (1)"
+      },
+      {
+        "arabic": "جوج",
+        "darija": "Jouj",
+        "phonetic": "jouj",
+        "french": "Deux (2)"
+      },
+      {
+        "arabic": "تلاتة",
+        "darija": "Tlata",
+        "phonetic": "tla-ta",
+        "french": "Trois (3)"
+      },
+      {
+        "arabic": "ربعة",
+        "darija": "Rb3a",
+        "phonetic": "rba-a",
+        "french": "Quatre (4)"
+      },
+      {
+        "arabic": "خمسة",
+        "darija": "Khamsa",
+        "phonetic": "kham-sa",
+        "french": "Cinq (5)"
+      },
+      {
+        "arabic": "ستة",
+        "darija": "Setta",
+        "phonetic": "set-ta",
+        "french": "Six (6)"
+      },
+      {
+        "arabic": "سبعة",
+        "darija": "Sb3a",
+        "phonetic": "sba-a",
+        "french": "Sept (7)"
+      },
+      {
+        "arabic": "تمنية",
+        "darija": "Tmenya",
+        "phonetic": "tmen-ya",
+        "french": "Huit (8)"
+      },
+      {
+        "arabic": "تسعود",
+        "darija": "Ts3oud",
+        "phonetic": "tsa-oud",
+        "french": "Neuf (9)"
+      },
+      {
+        "arabic": "عشرة",
+        "darija": "3chra",
+        "phonetic": "ach-ra",
+        "french": "Dix (10)"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Que veut dire « Tlata » ?",
+        "options": [
+          "3",
+          "5",
+          "2",
+          "4"
+        ],
+        "answer": "3"
+      },
+      {
+        "prompt": "Comment dit-on 5 ?",
+        "options": [
+          "Setta",
+          "Khamsa",
+          "Jouj",
+          "Rb3a"
+        ],
+        "answer": "Khamsa"
+      },
+      {
+        "prompt": "Que veut dire « Tmenya » ?",
+        "options": [
+          "9",
+          "6",
+          "8",
+          "7"
+        ],
+        "answer": "8"
+      }
+    ]
+  },
+  {
+    "title": "Au café et au restaurant",
+    "description": "Commander un thé, demander l'addition et dire que c'est délicieux.",
+    "level": "debutant",
+    "category": "vie-quotidienne",
+    "duration": 12,
+    "phrases": [
+      {
+        "arabic": "بغيت أتاي",
+        "darija": "Bghit atay",
+        "phonetic": "bghit a-tay",
+        "french": "Je voudrais du thé"
+      },
+      {
+        "arabic": "بغيت قهوة",
+        "darija": "Bghit qahwa",
+        "phonetic": "bghit qah-wa",
+        "french": "Je voudrais un café"
+      },
+      {
+        "arabic": "أتاي بالنعناع",
+        "darija": "Atay b na3na3",
+        "phonetic": "a-tay bi na-na",
+        "french": "Thé à la menthe"
+      },
+      {
+        "arabic": "بلا سكر",
+        "darija": "Bla sokkar",
+        "phonetic": "bla sok-kar",
+        "french": "Sans sucre"
+      },
+      {
+        "arabic": "بغيت شوية د الما",
+        "darija": "Bghit chwiya d lma",
+        "phonetic": "bghit chwi-ya de el-ma",
+        "french": "Je voudrais un peu d'eau"
+      },
+      {
+        "arabic": "بنين",
+        "darija": "Bnin",
+        "phonetic": "bnine",
+        "french": "Délicieux"
+      },
+      {
+        "arabic": "بشحال هادشي؟",
+        "darija": "Bchhal hadchi ?",
+        "phonetic": "b-chhal had-chi",
+        "french": "C'est combien, tout ça ?"
+      },
+      {
+        "arabic": "الحساب عافاك",
+        "darija": "L7sab afak",
+        "phonetic": "el-hsab a-fak",
+        "french": "L'addition, s'il vous plaît"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Que commande-t-on avec « Bghit atay » ?",
+        "options": [
+          "Du pain",
+          "Du thé",
+          "Un café",
+          "De l'eau"
+        ],
+        "answer": "Du thé"
+      },
+      {
+        "prompt": "Comment demander l'addition ?",
+        "options": [
+          "Bghit qahwa",
+          "Bnin",
+          "L7sab afak",
+          "Bla sokkar"
+        ],
+        "answer": "L7sab afak"
+      },
+      {
+        "prompt": "Que signifie « Bnin » ?",
+        "options": [
+          "Délicieux",
+          "Merci",
+          "Cher",
+          "Chaud"
+        ],
+        "answer": "Délicieux"
+      }
+    ]
+  },
+  {
+    "title": "Au souk : marchander",
+    "description": "Les phrases clés pour négocier un prix avec le sourire.",
+    "level": "intermediaire",
+    "category": "vie-quotidienne",
+    "duration": 12,
+    "phrases": [
+      {
+        "arabic": "بشحال هادا؟",
+        "darija": "Bchhal hada ?",
+        "phonetic": "b-chhal ha-da",
+        "french": "Combien ça coûte ?"
+      },
+      {
+        "arabic": "غالي بزاف",
+        "darija": "Ghali bzzaf",
+        "phonetic": "gha-li bez-zaf",
+        "french": "C'est trop cher"
+      },
+      {
+        "arabic": "نقص شوية",
+        "darija": "Naqqes chwiya",
+        "phonetic": "nak-kes chwi-ya",
+        "french": "Baisse un peu le prix"
+      },
+      {
+        "arabic": "آخر ثمن؟",
+        "darija": "Akhir taman ?",
+        "phonetic": "a-kher ta-man",
+        "french": "Dernier prix ?"
+      },
+      {
+        "arabic": "غادي نشوف",
+        "darija": "Ghadi nchouf",
+        "phonetic": "gha-di n-chouf",
+        "french": "Je vais voir (je vais réfléchir)"
+      },
+      {
+        "arabic": "مزيان",
+        "darija": "Mzyan",
+        "phonetic": "mez-yane",
+        "french": "Bien / bon"
+      },
+      {
+        "arabic": "ما بغيتش",
+        "darija": "Ma bghitch",
+        "phonetic": "ma bghit-ch",
+        "french": "Je n'en veux pas"
+      },
+      {
+        "arabic": "صافي، غادي ناخدو",
+        "darija": "Safi, ghadi nakhdou",
+        "phonetic": "sa-fi gha-di nakh-dou",
+        "french": "D'accord, je le prends"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Comment dit-on « C'est trop cher » ?",
+        "options": [
+          "Bnin",
+          "Safi",
+          "Mzyan",
+          "Ghali bzzaf"
+        ],
+        "answer": "Ghali bzzaf"
+      },
+      {
+        "prompt": "Que demande-t-on avec « Naqqes chwiya » ?",
+        "options": [
+          "Partir",
+          "Payer",
+          "Goûter",
+          "Baisser le prix"
+        ],
+        "answer": "Baisser le prix"
+      },
+      {
+        "prompt": "Que veut dire « Safi » dans « Safi, ghadi nakhdou » ?",
+        "options": [
+          "D'accord",
+          "Cher",
+          "Loin",
+          "Merci"
+        ],
+        "answer": "D'accord"
+      }
+    ]
+  },
+  {
+    "title": "Se déplacer en ville",
+    "description": "Demander son chemin, prendre un taxi et comprendre les directions.",
+    "level": "debutant",
+    "category": "voyage",
+    "duration": 10,
+    "phrases": [
+      {
+        "arabic": "فين كاين...؟",
+        "darija": "Fin kayn ... ?",
+        "phonetic": "fine ka-yin",
+        "french": "Où se trouve... ?"
+      },
+      {
+        "arabic": "فين كاين لمحطة؟",
+        "darija": "Fin kayn lmahatta ?",
+        "phonetic": "fine ka-yin el-ma-hat-ta",
+        "french": "Où est la gare ?"
+      },
+      {
+        "arabic": "نيشان",
+        "darija": "Nichane",
+        "phonetic": "ni-chane",
+        "french": "Tout droit"
+      },
+      {
+        "arabic": "على اليمين",
+        "darija": "3la limin",
+        "phonetic": "ala li-mine",
+        "french": "À droite"
+      },
+      {
+        "arabic": "على اليسار",
+        "darija": "3la lissar",
+        "phonetic": "ala lis-sar",
+        "french": "À gauche"
+      },
+      {
+        "arabic": "قريب",
+        "darija": "Qrib",
+        "phonetic": "krib",
+        "french": "Proche"
+      },
+      {
+        "arabic": "بعيد",
+        "darija": "B3id",
+        "phonetic": "be-id",
+        "french": "Loin"
+      },
+      {
+        "arabic": "بغيت طاكسي",
+        "darija": "Bghit taksi",
+        "phonetic": "bghit tak-si",
+        "french": "Je voudrais un taxi"
+      },
+      {
+        "arabic": "وقف هنا عافاك",
+        "darija": "Wqef hna afak",
+        "phonetic": "ou-kef h-na a-fak",
+        "french": "Arrête-toi ici, s'il te plaît"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Que veut dire « Nichane » ?",
+        "options": [
+          "Tout droit",
+          "À droite",
+          "À gauche",
+          "Loin"
+        ],
+        "answer": "Tout droit"
+      },
+      {
+        "prompt": "Comment dit-on « Loin » ?",
+        "options": [
+          "Qrib",
+          "Hna",
+          "Nichane",
+          "B3id"
+        ],
+        "answer": "B3id"
+      },
+      {
+        "prompt": "Quelle phrase demande où se trouve la gare ?",
+        "options": [
+          "Qrib",
+          "Wqef hna afak",
+          "Fin kayn lmahatta ?",
+          "Bghit taksi"
+        ],
+        "answer": "Fin kayn lmahatta ?"
+      }
+    ]
+  },
+  {
+    "title": "Santé et urgences",
+    "description": "Demander de l'aide, trouver une pharmacie et décrire un malaise.",
+    "level": "intermediaire",
+    "category": "voyage",
+    "duration": 10,
+    "phrases": [
+      {
+        "arabic": "عاونوني!",
+        "darija": "3awnouni !",
+        "phonetic": "a-oun-ou-ni",
+        "french": "Aidez-moi !"
+      },
+      {
+        "arabic": "أنا مريض",
+        "darija": "Ana mrid",
+        "phonetic": "a-na mrid",
+        "french": "Je suis malade (homme)"
+      },
+      {
+        "arabic": "راسي كيضرني",
+        "darija": "Rassi kaydorrni",
+        "phonetic": "ras-si kay-dor-ni",
+        "french": "J'ai mal à la tête"
+      },
+      {
+        "arabic": "فين كاين السبيطار؟",
+        "darija": "Fin kayn sbitar ?",
+        "phonetic": "fine ka-yin es-bi-tar",
+        "french": "Où est l'hôpital ?"
+      },
+      {
+        "arabic": "بغيت صيدلية",
+        "darija": "Bghit saydaliya",
+        "phonetic": "bghit say-da-li-ya",
+        "french": "Je cherche une pharmacie"
+      },
+      {
+        "arabic": "عيط للبوليس",
+        "darija": "3iyet l lbolis",
+        "phonetic": "ai-yet el-bo-lis",
+        "french": "Appelle la police"
+      },
+      {
+        "arabic": "ضروري",
+        "darija": "Darouri",
+        "phonetic": "da-rou-ri",
+        "french": "C'est urgent / nécessaire"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Que dit-on pour demander de l'aide ?",
+        "options": [
+          "Mzyan",
+          "3awnouni !",
+          "Bslama",
+          "Safi"
+        ],
+        "answer": "3awnouni !"
+      },
+      {
+        "prompt": "Que signifie « Saydaliya » ?",
+        "options": [
+          "Hôpital",
+          "Police",
+          "Pharmacie",
+          "Taxi"
+        ],
+        "answer": "Pharmacie"
+      },
+      {
+        "prompt": "Comment dit-on « Je suis malade » (homme) ?",
+        "options": [
+          "Ana mrid",
+          "Ana men Fransa",
+          "Bghit atay",
+          "Bslama"
+        ],
+        "answer": "Ana mrid"
+      }
+    ]
+  },
+  {
+    "title": "Politesse et traditions",
+    "description": "Les formules religieuses et sociales que l'on entend partout au Maroc.",
+    "level": "intermediaire",
+    "category": "culture",
+    "duration": 12,
+    "phrases": [
+      {
+        "arabic": "بسم الله",
+        "darija": "Bismillah",
+        "phonetic": "bis-mil-lah",
+        "french": "Au nom de Dieu (avant de manger ou de commencer)"
+      },
+      {
+        "arabic": "الحمد لله",
+        "darija": "Hamdullah",
+        "phonetic": "ham-dou-lillah",
+        "french": "Dieu merci"
+      },
+      {
+        "arabic": "إن شاء الله",
+        "darija": "Inchallah",
+        "phonetic": "in-cha-llah",
+        "french": "Si Dieu le veut"
+      },
+      {
+        "arabic": "بارك الله فيك",
+        "darija": "Baraka Allahou fik",
+        "phonetic": "ba-ra-ka lla-hou fik",
+        "french": "Que Dieu te bénisse (merci)"
+      },
+      {
+        "arabic": "مرحبا بيك",
+        "darija": "Merhba bik",
+        "phonetic": "mer-ha-ba bik",
+        "french": "Bienvenue"
+      },
+      {
+        "arabic": "عيد مبارك",
+        "darija": "3id mabrouk",
+        "phonetic": "id mab-rouk",
+        "french": "Bonne fête (Aïd moubarak)"
+      },
+      {
+        "arabic": "رمضان كريم",
+        "darija": "Ramadan karim",
+        "phonetic": "ra-ma-dane ka-rim",
+        "french": "Vœux de Ramadan"
+      },
+      {
+        "arabic": "صحة",
+        "darija": "Sahha",
+        "phonetic": "sa-ha",
+        "french": "Bon appétit / À ta santé"
+      }
+    ],
+    "quiz": [
+      {
+        "prompt": "Quand dit-on « Bismillah » ?",
+        "options": [
+          "Avant de manger",
+          "Pour dire au revoir",
+          "Pour demander son chemin",
+          "Pour marchander"
+        ],
+        "answer": "Avant de manger"
+      },
+      {
+        "prompt": "Que veut dire « Merhba bik » ?",
+        "options": [
+          "Bienvenue",
+          "Au revoir",
+          "Combien ?",
+          "Pardon"
+        ],
+        "answer": "Bienvenue"
+      },
+      {
+        "prompt": "Quelle expression signifie « Dieu merci » ?",
+        "options": [
+          "Sahha",
+          "Hamdullah",
+          "Inchallah",
+          "Bslama"
+        ],
+        "answer": "Hamdullah"
+      }
+    ]
+  }
+]
